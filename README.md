@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Следы в заброшенной лестничной клетке.png" alt="Логотип" width="300">
+  <img src="logo.png" alt="logo" width="300">
 </p>
 
 # 5 Nights in the Apartment Building: PC Edition
