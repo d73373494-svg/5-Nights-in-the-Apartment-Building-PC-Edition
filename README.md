@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="logo" width="300">
+  <img src="banner.png" alt="banner" width="300">
 </p>
 
 # 5 Nights in the Apartment Building: PC Edition
